@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullr Template - Refactored</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-progress">
+        <input type="range" id="scroll-range" min="0" max="100" value="0">
+        <span id="scroll-percentage">0%</span>
+    </div>
+
+
+    <header class="hero">
+        <div class="hero__header">
+            <a href="#" class="hero__logo">
+                <img src="assets/main-logo.png" alt="Fullr Logo">
+                <div class="hero__logo-dot"></div>
+            </a>
+            <nav class="hero__nav">
+                <ul>
+                    <li><a href="#">Courses &#x25BE;</a></li>
+                    <li><a href="#">Platforms &#x25BE;</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+        <main class="hero__content">
+            <div class="hero__text-content">
+                <h1 class="hero__title">A New Way To <br><span>Begin</span></h1>
+                <p class="hero__description">
+                  "Online education is electronically supported learning that relies on the Internet for teacher/student
+                  interaction and the distribution of class materials."
+                </p>
+                <div class="hero__cta">
+                  <button class="hero__cta-button" aria-label="Play video">▶</button>
+                  <span class="hero__cta-text">What's null?</span>
+                </div>
+                <hr class="hero__divider">
+            </div>
+        </main>
+    </header>
+
+    <main>
+        <section class="stats container">
+            <div class="stats__card">
+                <div class="stats__icon-wrapper stats__icon-wrapper--blue">
+                    <svg class="stats__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1 14h-2V7h2v9z"/></svg>
+                </div>
+                <p class="stats__number">60,000+</p>
+                <p class="stats__text">Hours content</p>
+            </div>
+            <div class="stats__card">
+                <div class="stats__icon-wrapper stats__icon-wrapper--transparent">
+                    <svg class="stats__icon" viewBox="0 0 512 512"><g><path d="M458.159,404.216c-18.93-33.65-49.934-71.764-100.409-93.431c-28.868,20.196-63.938,32.087-101.745,32.087   c-37.828,0-72.898-11.89-101.767-32.087c-50.474,21.667-81.479,59.782-100.398,93.431C28.731,448.848,48.417,512,91.842,512   c43.426,0,164.164,0,164.164,0s120.726,0,164.153,0C463.583,512,483.269,448.848,458.159,404.216z"/><path d="M256.005,300.641c74.144,0,134.231-60.108,134.231-134.242v-32.158C390.236,60.108,330.149,0,256.005,0   c-74.155,0-134.252,60.108-134.252,134.242V166.4C121.753,240.533,181.851,300.641,256.005,300.641z"/></g></svg>
+                </div>
+                <p class="stats__number">1,00,000+</p>
+                <p class="stats__text">Students</p>
+            </div>
+            <div class="stats__card">
+                <div class="stats__icon-wrapper stats__icon-wrapper--blue">
+                    <svg class="stats__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1C5.9 1 1 5.9 1 12s4.9 11 11 11 11-4.9 11-11S18.1 1 12 1zm5.2 13.7c-.2.2-.5.3-.7.3s-.5-.1-.7-.3l-2.8-2.8-1.5 3.5c-.1.3-.4.5-.7.5s-.6-.2-.7-.5L9.2 12 6.3 14.8c-.2.2-.5.3-.7.3s-.5-.1-.7-.3c-.4-.4-.4-1 0-1.4l3.5-3.5c.2-.2.5-.3.7-.3s.5.1.7.3l1.8 4.2 2.8-6.5c.1-.3.4-.5.7-.5s.6.2.7.5l4 9c.3.8-.1 1.6-.9 1.9z"/></svg>
+                </div>
+                <p class="stats__number">110+</p>
+                <p class="stats__text">Countries</p>
+            </div>
+        </section>
+
+        <section class="courses container">
+            <header class="section-header">
+                <h2 class="section-header__title">Our Popular Courses</h2>
+                <p class="section-header__description">
+                    Lorem ipsum dolor sit amet, in sed integer. Scelerisque nam evget imperdiet accumsan, ipsum turpis cursus. In elit amet, tortor nunc.
+                </p>
+            </header>
+            <div class="courses__grid">
+                <article class="courses__card">
+                    <figure class="courses__card-image-wrapper">
+                        <img src="assets/courses-img1.jpg" alt="Creative Writing" class="courses__card-image">
+                        <figcaption class="courses__card-tag">Creative</figcaption>
+                    </figure>
+                    <div class="courses__card-content">
+                        <h3 class="courses__card-title">Creative Writing</h3>
+                        <p class="courses__card-description">Creative Writing: Creative writing is any writing that goes outside the bounds of normal professional</p>
+                        <div class="courses__card-footer">
+                            <span class="courses__card-lessons">
+                                <span class="courses__card-icon">▶️</span> 12x Lessons
+                            </span>
+                            <span class="courses__card-rating">
+                                4.9&nbsp;<span class="courses__card-icon courses__card-icon--star">★</span>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+                <article class="courses__card">
+                    <figure class="courses__card-image-wrapper">
+                        <img src="assets/courses-img2.jpg" alt="Web Development" class="courses__card-image">
+                        <figcaption class="courses__card-tag">Creative</figcaption>
+                    </figure>
+                    <div class="courses__card-content">
+                        <h3 class="courses__card-title">Web Development</h3>
+                        <p class="courses__card-description">Creative Writing: Creative writing is any writing that goes outside the bounds of normal professional</p>
+                        <div class="courses__card-footer">
+                            <span class="courses__card-lessons">
+                                <span class="courses__card-icon">▶️</span> 12x Lessons
+                            </span>
+                            <span class="courses__card-rating">
+                                4.9&nbsp;<span class="courses__card-icon courses__card-icon--star">★</span>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+                <article class="courses__card">
+                    <figure class="courses__card-image-wrapper">
+                        <img src="assets/courses-img3.jpg" alt="Graphic Design" class="courses__card-image">
+                        <figcaption class="courses__card-tag">Creative</figcaption>
+                    </figure>
+                    <div class="courses__card-content">
+                        <h3 class="courses__card-title">Graphic Design</h3>
+                        <p class="courses__card-description">Creative Writing: Creative writing is any writing that goes outside the bounds of normal professional</p>
+                        <div class="courses__card-footer">
+                            <span class="courses__card-lessons">
+                                <span class="courses__card-icon">▶️</span> 12x Lessons
+                            </span>
+                            <span class="courses__card-rating">
+                                4.9&nbsp;<span class="courses__card-icon courses__card-icon--star">★</span>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="benefits__container container">
+                <div class="benefits__gallery">
+                    <div class="benefits__gallery-image benefits__gallery-image--1"></div>
+                    <div class="benefits__gallery-image benefits__gallery-image--2"></div>
+                    <div class="benefits__gallery-image benefits__gallery-image--3"></div>
+                    <div class="benefits__gallery-image benefits__gallery-image--4"></div>
+                    <div class="benefits__gallery-image benefits__gallery-image--5"></div>
+                    <div class="benefits__gallery-image benefits__gallery-image--6"></div>
+                </div>
+                <div class="benefits__content">
+                    <h2 class="benefits__title">Benefits from our online learning</h2>
+                    <div class="benefits__item">
+                        <div class="benefits__item-icon">
+                            <svg viewBox="0 0 42 40" fill="#F0EBFF"><path d="M4.33334 0.25C2.02084 0.25 0.166672 2.10417 0.166672 4.41667V25.25C0.166672 26.3551 0.605658 27.4149 1.38706 28.1963C2.16846 28.9777 3.22827 29.4167 4.33334 29.4167H21V39.8333L27.25 33.5833L33.5 39.8333V29.4167H37.6667C38.7717 29.4167 39.8316 28.9777 40.613 28.1963C41.3944 27.4149 41.8333 26.3551 41.8333 25.25V4.41667C41.8333 3.3116 41.3944 2.25179 40.613 1.47039C39.8316 0.688987 38.7717 0.25 37.6667 0.25H4.33334ZM21 4.41667L27.25 8.58333L33.5 4.41667V11.7083L39.75 14.8333L33.5 17.9583V25.25L27.25 21.0833L21 25.25V17.9583L14.75 14.8333L21 11.7083V4.41667ZM4.33334 4.41667H14.75V8.58333H4.33334V4.41667ZM4.33334 12.75H10.5833V16.9167H4.33334V12.75ZM4.33334 21.0833H14.75V25.25H4.33334V21.0833Z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="benefits__item-title">Online Degrees</h3>
+                            <p class="benefits__item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim</p>
+                        </div>
+                    </div>
+                    <div class="benefits__item">
+                        <div class="benefits__item-icon">
+                            <svg viewBox="0 0 31 39" fill="#F0EBFF"><path d="M28.75 17.625C29.3875 17.625 30.0063 17.6812 30.625 17.775V4.5C30.625 2.4375 28.9375 0.75 26.875 0.75H4.375C2.3125 0.75 0.625 2.4375 0.625 4.5V34.5C0.625 36.5625 2.3125 38.25 4.375 38.25H17.9875C16.6141 36.2833 15.8063 33.9776 15.6521 31.5838C15.4979 29.19 16.0031 26.7997 17.1129 24.6731C18.2226 22.5464 19.8943 20.7648 21.9461 19.5221C23.9979 18.2795 26.3512 17.6233 28.75 17.625ZM8.125 17.625V4.5H17.5V17.625L12.8125 14.8125L8.125 17.625Z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="benefits__item-title">Short courses</h3>
+                            <p class="benefits__item-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis</p>
+                        </div>
+                    </div>
+                    <button class="benefits__button">Click Here to Apply</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial">
+            <div class="testimonial__content container">
+                <header class="testimonial__header section-header">
+                    <h2 class="section-header__title">Student Testimonial</h2>
+                    <p class="section-header__description">vel fringilla est ullamcorper eget nulla facilisi etiam dignissim diam quis enim lobortis scelerisque fermentum dui faucibus in ornare quam viverra orci</p>
+                </header>
+                <article class="testimonial__card">
+                    <figure class="testimonial__image-wrapper">
+                        <img src="assets/student.jpg" alt="Photo of Jeo Stanlee" class="testimonial__image">
+                    </figure>
+                    <div class="testimonial__text">
+                        <blockquote class="testimonial__quote">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor
+                        </blockquote>
+                        <figcaption class="testimonial__author">-Jeo Stanlee</figcaption>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="get-started">
+            <div class="container">
+                <h2 class="get-started__title">Get Started Now!</h2>
+                <div class="get-started__card">
+                    <div class="get-started__column get-started__column--signin">
+                        <div class="get-started__column-header">
+                            <h3 class="get-started__form-title">Sign in</h3>
+                            <a href="#" class="get-started__reset-link">Reset password</a>
+                        </div>
+                        <form>
+                            <div class="get-started__input-group">
+                                <label for="email" class="get-started__label">Email</label>
+                                <input type="email" id="email" class="get-started__input">
+                            </div>
+                            <div class="get-started__input-group">
+                                <label for="password" class="get-started__label">Password</label>
+                                <input type="password" id="password" class="get-started__input">
+                            </div>
+                            <div class="get-started__option">
+                                <input type="checkbox" id="agree" class="get-started__checkbox">
+                                <label for="agree" class="get-started__option-label">I agree to everything</label>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+
+                            <span>I want to receive notifications</span>
+                            <button type="submit" class="get-started__button">Sign in</button>
+                        </form>
+                        <div class="get-started__separator">or</div>
+                        <button class="get-started__google-btn">
+                            <img class="get-started__google-icon" src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google icon">
+                            Continue with Google
+                        </button>
+                        <p class="get-started__terms">By continuing, you agree to the <span>Terms of use</span> and <span>Privacy Policy.</span></p>
+                    </div>
+                    <div class="get-started__column get-started__column--create">
+                        <h3 class="get-started__form-title">Create an account</h3>
+                        <p class="get-started__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis maximus</p>
+                        <ul class="get-started__feature-list">
+                            <li class="get-started__feature-item">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis maximus</li>
+                            <li class="get-started__feature-item">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis maximus</li>
+                            <li class="get-started__feature-item">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis maximus</li>
+                            <li class="get-started__feature-item">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis maximus</li>
+                        </ul>
+                        <button class="get-started__button">Create an account</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="api-section container">
+            <header class="section-header">
+                <h2 class="section-header__title">Featured Beers</h2>
+                <p class="section-header__description">A selection of our popular beers from the Punk API.</p>
+            </header>
+            <div id="beer-list" class="beer-list">
+            </div>
+            <div id="loader" class="loader-wrapper">
+                <div class="loader"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h3 class="footer__col-title">Product</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Pricing</a></li>
+                        <li><a href="#" class="footer__link">Solutions</a></li>
+                        <li><a href="#" class="footer__link">Education</a></li>
+                        <li><a href="#" class="footer__link">Team plans</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__col-title">About us</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">About</a></li>
+                        <li><a href="#" class="footer__link">Branding</a></li>
+                        <li><a href="#" class="footer__link">Newsroom</a></li>
+                        <li><a href="#" class="footer__link">Partnerships</a></li>
+                        <li><a href="#" class="footer__link">Affiliates</a></li>
+                        <li><a href="#" class="footer__link">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__col-title">Help and support</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Help center</a></li>
+                        <li><a href="#" class="footer__link">Contact us</a></li>
+                        <li><a href="#" class="footer__link">Privacy & Terms</a></li>
+                        <li><a href="#" class="footer__link">Safety information</a></li>
+                        <li><a href="#" class="footer__link">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__col-title">Community</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Agencies</a></li>
+                        <li><a href="#" class="footer__link">Freelancers</a></li>
+                        <li><a href="#" class="footer__link">Engineers</a></li>
+                    </ul>
+                </div>
+                <div class="footer__app-buttons">
+                    <a href="#" class="footer__app-btn">
+                        <svg width="28" height="34" viewBox="0 0 28 34"><path d="M23.1707 17.7191C23.132 13.5292 26.6893 11.4908 26.852 11.3959C24.8373 8.53203 21.7147 8.14073 20.6173 8.10953C17.9947 7.84043 15.4507 9.63963 14.1147 9.63963C12.752 9.63963 10.6947 8.13553 8.47734 8.17973C5.624 8.22263 2.95467 9.83333 1.49067 12.3345C-1.53066 17.4344 0.722672 24.9289 3.61734 29.0512C5.06534 31.0701 6.75734 33.3243 8.97201 33.245C11.1387 33.1579 11.948 31.8982 14.5627 31.8982C17.1533 31.8982 17.9133 33.245 20.172 33.1943C22.4973 33.1579 23.9613 31.1663 25.3587 29.1292C27.032 26.8152 27.704 24.5363 27.7307 24.4193C27.676 24.4011 23.2147 22.741 23.1707 17.7191Z"/><path d="M18.904 5.39773C20.0693 3.97683 20.8667 2.04373 20.6453 0.0820312C18.9587 0.154831 16.8493 1.21953 15.6347 2.60923C14.56 3.83383 13.6 5.84103 13.848 7.72863C15.7427 7.86643 17.688 6.79653 18.904 5.39773Z"/></svg>
+                        <div class="footer__app-btn-text">
+                            <p class="sub sub--download">Download on the</p>
+                            <p class="main">App Store</p>
+                        </div>
+                    </a>
+                    <a href="#" class="footer__app-btn">
+                        <svg width="34" height="36" viewBox="0 0 34 36"><path d="M0.913345 1.80044C0.521679 2.20019 0.295013 2.82257 0.295013 3.62857V32.3781C0.295013 33.1841 0.521679 33.8064 0.913345 34.2062L1.01001 34.2939L17.5333 18.1902V17.8099L1.01001 1.7062L0.913345 1.80044Z"/><path d="M25.035 23.5608L19.5333 18.1902V17.8099L25.0416 12.4393L25.165 12.5092L31.6883 16.128C33.55 17.155 33.55 18.845 31.6883 19.8785L25.165 23.4909L25.035 23.5608Z"/><path d="M24.165 24.491L18.5333 19.0001L1.91333 35.2062C2.53166 35.84 3.54 35.9163 4.68666 35.2826L24.165 24.491Z"/><path d="M24.165 11.5091L4.68666 0.717505C3.54 0.0902549 2.53166 0.166628 1.91333 0.800378L18.5333 17L24.165 11.5091Z"/></svg>
+                        <div class="footer__app-btn-text">
+                            <p class="sub">Get it on</p>
+                            <p class="main">Google Play</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <hr class="footer__divider">
+            <div class="footer__bottom">
+                <div class="footer__bottom-left">
+                    <p>&copy;copyright 2022</p>
+                    <a href="#" class="footer__link">Help</a>
+                    <a href="#" class="footer__link">Privacy</a>
+                    <a href="#" class="footer__link">Terms</a>
+                </div>
+                <div class="footer__bottom-right">
+                    <div class="footer__socials">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path></svg></a>
+                        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.714.01 3.668.053 1.054.047 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.418 1.373.465 2.427.043.954.053 1.238.053 3.668s-.01 2.714-.053 3.668a6.568 6.568 0 01-.465 2.427 4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.373.418-2.427.465-.954.043-1.238.053-3.668.053s-2.714-.01-3.668-.053a6.568 6.568 0 01-2.427-.465 4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.418-1.373-.465-2.427-.043-.954-.053-1.238-.053-3.668s.01-2.714.053-3.668c.047-1.054.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.22 2.465c.636-.247 1.373-.418 2.427-.465C9.601 2.01 9.885 2 12.315 2zM12 7.177a4.823 4.823 0 100 9.646 4.823 4.823 0 000-9.646zm0 7.773a2.95 2.95 0 110-5.9 2.95 2.95 0 010 5.9zm6.305-8.02a1.181 1.181 0 100-2.362 1.181 1.181 0 000 2.362z" clip-rule="evenodd"></path></svg></a>
+                    </div>
+                    <div class="footer__lang-selector">
+                        <span>English (United States)</span>
+                        <svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
