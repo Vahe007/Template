@@ -8,7 +8,7 @@ A clean and simple website template built with **pure HTML, CSS, and JavaScript*
 * **BEM Naming Convention**: All CSS class names follow the **Block–Element–Modifier (BEM)** methodology for a maintainable stylesheet.
 * **JavaScript Integration**:
 
-  * **Page Progress Bar**: A scrollable range input at the top that tracks your scroll progress. Turns into a star ⭐ when reaching the bottom.
+  * **Page Progress Bar**: A scrollable range input at the top that tracks your scroll progress
   * **Infinite Scrolling**: Automatically loads more items as you scroll down.
 * **API Integration**: Uses the [Brewbuddy API](https://brewbuddy.dev/beers) to fetch and display beer information dynamically.
 
